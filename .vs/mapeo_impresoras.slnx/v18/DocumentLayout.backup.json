@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|c:\\users\\alejandro.ponce\\onedrive - gltn.com.ar\\documents\\desarrollo\\c#\\mapeo_impresoras\\mapeo_impresoras\\listaimpresoras.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|solutionrelative:mapeo_impresoras\\listaimpresoras.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|c:\\users\\alejandro.ponce\\onedrive - gltn.com.ar\\documents\\desarrollo\\c#\\mapeo_impresoras\\mapeo_impresoras\\controlesui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|solutionrelative:mapeo_impresoras\\controlesui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|solutionrelative:mapeo_impresoras\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|c:\\users\\alejandro.ponce\\onedrive - gltn.com.ar\\documents\\desarrollo\\c#\\mapeo_impresoras\\mapeo_impresoras\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|solutionrelative:mapeo_impresoras\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|solutionrelative:mapeo_impresoras\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\printermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|solutionrelative:mapeo_impresoras\\printermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|solutionrelative:mapeo_impresoras\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\printer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|solutionrelative:mapeo_impresoras\\printer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5989D958-7FB6-4CBD-A21E-A8197EC260C5}|mapeo_impresoras\\mapeo_impresoras.csproj|solutionrelative:mapeo_impresoras\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ListaImpresoras.cs",
+              "DocumentMoniker": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\ListaImpresoras.cs",
+              "RelativeDocumentMoniker": "mapeo_impresoras\\ListaImpresoras.cs",
+              "ToolTip": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\ListaImpresoras.cs",
+              "RelativeToolTip": "mapeo_impresoras\\ListaImpresoras.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAiwJ0AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T20:09:39.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ControlesUI.cs",
+              "DocumentMoniker": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\ControlesUI.cs",
+              "RelativeDocumentMoniker": "mapeo_impresoras\\ControlesUI.cs",
+              "ToolTip": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\ControlesUI.cs",
+              "RelativeToolTip": "mapeo_impresoras\\ControlesUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T20:09:15.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\Form1.cs",
+              "RelativeDocumentMoniker": "mapeo_impresoras\\Form1.cs",
+              "ToolTip": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\Form1.cs",
+              "RelativeToolTip": "mapeo_impresoras\\Form1.cs",
+              "ViewState": "AgIAANMCAAAAAAAAAAAiwOcCAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T19:16:46.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\Form1.cs",
+              "RelativeDocumentMoniker": "mapeo_impresoras\\Form1.cs",
+              "ToolTip": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "mapeo_impresoras\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T19:47:23.707Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PrinterManager.cs",
+              "DocumentMoniker": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\PrinterManager.cs",
+              "RelativeDocumentMoniker": "mapeo_impresoras\\PrinterManager.cs",
+              "ToolTip": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\PrinterManager.cs",
+              "RelativeToolTip": "mapeo_impresoras\\PrinterManager.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAAAIAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T19:43:44.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "mapeo_impresoras\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\Form1.Designer.cs",
+              "RelativeToolTip": "mapeo_impresoras\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwBMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T19:47:04.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\Program.cs",
+              "RelativeDocumentMoniker": "mapeo_impresoras\\Program.cs",
+              "ToolTip": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\Program.cs",
+              "RelativeToolTip": "mapeo_impresoras\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T19:43:54.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Printer.cs",
+              "DocumentMoniker": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\Printer.cs",
+              "RelativeDocumentMoniker": "mapeo_impresoras\\Printer.cs",
+              "ToolTip": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\Printer.cs",
+              "RelativeToolTip": "mapeo_impresoras\\Printer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T19:43:30.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\Form1.resx",
+              "RelativeDocumentMoniker": "mapeo_impresoras\\Form1.resx",
+              "ToolTip": "C:\\Users\\alejandro.ponce\\OneDrive - gltn.com.ar\\Documents\\Desarrollo\\C#\\mapeo_impresoras\\mapeo_impresoras\\Form1.resx",
+              "RelativeToolTip": "mapeo_impresoras\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-11-17T19:47:12.251Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
