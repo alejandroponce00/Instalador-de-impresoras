@@ -8,3 +8,13 @@ C:\Users\alejandro.ponce\OneDrive - gltn.com.ar\Documents\Desarrollo\C#\mapeo_im
 C:\Users\alejandro.ponce\OneDrive - gltn.com.ar\Documents\Desarrollo\C#\mapeo_impresoras\mapeo_impresoras\obj\Debug\mapeo_impresoras.csproj.CoreCompileInputs.cache
 C:\Users\alejandro.ponce\OneDrive - gltn.com.ar\Documents\Desarrollo\C#\mapeo_impresoras\mapeo_impresoras\obj\Debug\mapeo_impresoras.exe
 C:\Users\alejandro.ponce\OneDrive - gltn.com.ar\Documents\Desarrollo\C#\mapeo_impresoras\mapeo_impresoras\obj\Debug\mapeo_impresoras.pdb
+C:\Users\aleja\OneDrive\Documents\c#\mapeo_impresoras\mapeo_impresoras\bin\Debug\mapeo_impresoras.exe.config
+C:\Users\aleja\OneDrive\Documents\c#\mapeo_impresoras\mapeo_impresoras\bin\Debug\mapeo_impresoras.exe
+C:\Users\aleja\OneDrive\Documents\c#\mapeo_impresoras\mapeo_impresoras\bin\Debug\mapeo_impresoras.pdb
+C:\Users\aleja\OneDrive\Documents\c#\mapeo_impresoras\mapeo_impresoras\obj\Debug\mapeo_impresoras.csproj.AssemblyReference.cache
+C:\Users\aleja\OneDrive\Documents\c#\mapeo_impresoras\mapeo_impresoras\obj\Debug\mapeo_impresoras.Form1.resources
+C:\Users\aleja\OneDrive\Documents\c#\mapeo_impresoras\mapeo_impresoras\obj\Debug\mapeo_impresoras.Properties.Resources.resources
+C:\Users\aleja\OneDrive\Documents\c#\mapeo_impresoras\mapeo_impresoras\obj\Debug\mapeo_impresoras.csproj.GenerateResource.cache
+C:\Users\aleja\OneDrive\Documents\c#\mapeo_impresoras\mapeo_impresoras\obj\Debug\mapeo_impresoras.csproj.CoreCompileInputs.cache
+C:\Users\aleja\OneDrive\Documents\c#\mapeo_impresoras\mapeo_impresoras\obj\Debug\mapeo_impresoras.exe
+C:\Users\aleja\OneDrive\Documents\c#\mapeo_impresoras\mapeo_impresoras\obj\Debug\mapeo_impresoras.pdb
